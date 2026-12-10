@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Verde oscuro principal (#14532d) */
+    --primary: 144 61% 20%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Verde muy suave / gris claro para secundarios */
+    --secondary: 142 30% 95%;
+    --secondary-foreground: 144 61% 20%;
+
+    --muted: 210 30% 95%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 142 35% 93%;
+    --accent-foreground: 144 61% 18%;
+
+    /* Rojo para alertas y errores */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Naranja para advertencias */
+    --warning: 25 95% 53%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Verde suave para estados positivos */
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 214 25% 89%;
+    --input: 214 25% 87%;
+    --ring: 144 61% 20%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+/* Scrollbar sutil y limpio */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
