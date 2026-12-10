@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GastroStock Pro — Sistema de Gestión de Inventario para Comida Rápida
 
 Aplicación web SaaS profesional y transaccional diseñada para administrar integralmente el inventario, compras, recetas, ventas, mermas, kardex y reportes de un establecimiento de comida rápida.
@@ -141,3 +142,6 @@ El proyecto incluye `vercel.json` configurado para enrutamiento SPA.
 2. Importa el proyecto en Vercel o Netlify (`Build Command: npm run build`, `Output Directory: dist`).
 3. Configura las variables de entorno `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` en el panel del hosting.
 4. En Supabase Dashboard -> **Authentication -> URL Configuration**, agrega el dominio de producción en *Site URL* y *Redirect URLs*.
+=======
+# Inventario-master
+>>>>>>> e3113604fb08d79e23ebb27027f2f376aef1bfce
