@@ -25,6 +25,7 @@ import { useAuth, type PermissionAction } from '@/contexts/AuthContext'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { cn } from '@/lib/utils'
+import { DEFAULT_TIMEZONE } from '@/lib/formatters'
 
 interface NavItem {
   label: string
@@ -89,8 +90,8 @@ export function AppLayout() {
             <UtensilsCrossed className="h-5 w-5 text-emerald-200" />
           </div>
           <div className="leading-tight">
-            <span className="block text-sm font-bold tracking-tight">GastroStock Pro</span>
-            <span className="block text-[11px] text-emerald-200/80">Control de Inventario</span>
+            <span className="block text-sm font-bold tracking-tight">Inventario Master</span>
+            <span className="block text-[11px] text-emerald-200/80">Gestión de Inventario</span>
           </div>
         </div>
         <button
@@ -196,7 +197,7 @@ export function AppLayout() {
               <span className="font-medium text-slate-700">Sucursal Principal</span>
               <span>•</span>
               <Clock className="h-3.5 w-3.5" />
-              <span>America/La_Paz</span>
+              <span>{DEFAULT_TIMEZONE}</span>
               <span>•</span>
               <span>Moneda: Bs</span>
             </div>

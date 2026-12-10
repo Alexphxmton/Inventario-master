@@ -3,7 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Plus, AlertTriangle } from 'lucide-react'
 import { toast } from 'sonner'
 import { api } from '@/services/api'
-import { formatDateTime, formatNumber, formatStock, getCompatibleUnits, getTodayInputDate } from '@/lib/formatters'
+import { formatDateTime, formatNumber, formatStock, getCompatibleUnits, getLocalDateTimestamp, getTodayInputDate } from '@/lib/formatters'
 import { generateIdempotencyKey } from '@/lib/utils'
 import type { AdjustmentType, UnitType } from '@/types/database'
 import { PageHeader } from '@/components/shared/PageHeader'
@@ -69,7 +69,7 @@ export function AdjustmentsPage() {
         unit,
         reason: reason.trim(),
         notes: notes.trim() || undefined,
-        adjustment_date: `${adjustmentDate}T12:00:00-04:00`,
+        adjustment_date: getLocalDateTimestamp(adjustmentDate),
         idempotency_key: idempotencyKey,
       })
     },

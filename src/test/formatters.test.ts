@@ -5,6 +5,8 @@ import {
   formatCurrency,
   formatDate,
   formatStock,
+  getLocalDateTimestamp,
+  getTimestampRangeForDates,
   getCompatibleUnits,
 } from '@/lib/formatters'
 
@@ -20,6 +22,14 @@ describe('Formatters y conversiones de unidades', () => {
     // 2026-05-15T02:00:00Z es 14/05/2026 22:00 en America/La_Paz (UTC-4)
     expect(formatDate('2026-05-15T02:00:00Z')).toBe('14/05/2026')
     expect(formatDate('2026-05-15T14:00:00Z')).toBe('15/05/2026')
+  })
+
+  it('mantiene el día calendario y filtra timestamps por el día local de Bolivia', () => {
+    const range = getTimestampRangeForDates('2026-12-09', '2026-12-09')
+    expect(range.start).toBe('2026-12-09T04:00:00.000Z')
+    expect(range.endExclusive).toBe('2026-12-10T04:00:00.000Z')
+    expect(formatDate('2026-12-09')).toBe('09/12/2026')
+    expect(getLocalDateTimestamp('2026-12-09')).toBe('2026-12-09T16:00:00.000Z')
   })
 
   it('convierte unidades compatibles con exactitud', () => {

@@ -1,7 +1,7 @@
 import * as XLSX from 'xlsx'
 import jsPDF from 'jspdf'
 import autoTable from 'jspdf-autotable'
-import { formatDateTime } from '@/lib/formatters'
+import { DEFAULT_TIMEZONE, formatDateTime } from '@/lib/formatters'
 
 export interface ExportColumn {
   header: string
@@ -46,7 +46,7 @@ export function exportToPdf(params: {
   doc.text(params.title, 36, 28)
 
   doc.setFontSize(9)
-  const generatedLabel = `Generado: ${formatDateTime(new Date())} (America/La_Paz)`
+  const generatedLabel = `Generado: ${formatDateTime(new Date())} (${DEFAULT_TIMEZONE})`
   doc.text(params.subtitle ? `${params.subtitle}  |  ${generatedLabel}` : generatedLabel, 36, 44)
 
   const head = [params.columns.map((c) => c.header)]

@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# GastroStock Pro — Sistema de Gestión de Inventario para Comida Rápida
+# Inventario Master — Sistema de Gestión de Inventario para Comida Rápida
 
 Aplicación web SaaS profesional y transaccional diseñada para administrar integralmente el inventario, compras, recetas, ventas, mermas, kardex y reportes de un establecimiento de comida rápida.
 
@@ -57,7 +57,7 @@ Completa con tus credenciales públicas de Supabase (**nunca** incluyas `SUPABAS
 ```env
 VITE_SUPABASE_URL=https://tu-proyecto.supabase.co
 VITE_SUPABASE_ANON_KEY=tu_clave_anon_publica
-VITE_APP_NAME=GastroStock Pro
+VITE_APP_NAME=Inventario Master
 VITE_DEFAULT_TIMEZONE=America/La_Paz
 VITE_DEFAULT_CURRENCY=Bs
 ```

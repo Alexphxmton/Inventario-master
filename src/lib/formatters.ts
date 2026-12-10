@@ -18,6 +18,10 @@ export function getTimestampRangeForDates(startDate?: string, endDate?: string, 
   return { start, endExclusive }
 }
 
+export function getLocalDateTimestamp(date: string, time = '12:00:00', tz = DEFAULT_TIMEZONE): string {
+  return fromZonedTime(`${date}T${time}`, tz).toISOString()
+}
+
 export const UNIT_OPTIONS: { value: UnitType; label: string; shortLabel: string; baseUnit: BaseUnit; factor: number }[] = [
   { value: 'unidad', label: 'Unidades', shortLabel: 'und', baseUnit: 'unidad', factor: 1 },
   { value: 'kg', label: 'Kilogramos (kg)', shortLabel: 'kg', baseUnit: 'g', factor: 1000 },

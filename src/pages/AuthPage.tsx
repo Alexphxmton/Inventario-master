@@ -88,7 +88,7 @@ export function AuthPage() {
           </CardHeader>
           <CardContent className="space-y-4 text-sm text-slate-700">
             <p>
-              Para conectar GastroStock Pro a su base de datos real de PostgreSQL en Supabase, cree un archivo{' '}
+              Para conectar Inventario Master a su base de datos real de PostgreSQL en Supabase, cree un archivo{' '}
               <code className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs">.env</code> en la raíz del proyecto
               a partir de <code className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs">.env.example</code>:
             </p>
@@ -113,7 +113,7 @@ export function AuthPage() {
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-[#14532d] text-white shadow-sm">
             <UtensilsCrossed className="h-6 w-6" />
           </div>
-          <h1 className="mt-4 text-2xl font-bold tracking-tight text-slate-900">GastroStock Pro</h1>
+          <h1 className="mt-4 text-2xl font-bold tracking-tight text-slate-900">Inventario Master</h1>
           <p className="mt-1 text-sm text-slate-500">
             Sistema profesional de gestión de inventario para comida rápida
           </p>

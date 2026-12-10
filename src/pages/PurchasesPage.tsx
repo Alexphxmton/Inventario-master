@@ -4,7 +4,7 @@ import { Plus, Trash2, Eye, Ban, ShoppingBag } from 'lucide-react'
 import { toast } from 'sonner'
 import { api } from '@/services/api'
 import { useAuth } from '@/contexts/AuthContext'
-import { formatCurrency, formatDate, formatDateTime, formatNumber, getCompatibleUnits, getTodayInputDate } from '@/lib/formatters'
+import { formatCurrency, formatDate, formatDateTime, formatNumber, getCompatibleUnits, getLocalDateTimestamp, getTodayInputDate } from '@/lib/formatters'
 import { generateIdempotencyKey } from '@/lib/utils'
 import type { Purchase, UnitType } from '@/types/database'
 import { PageHeader } from '@/components/shared/PageHeader'
@@ -105,7 +105,7 @@ export function PurchasesPage() {
       }
       return api.registerPurchase({
         supplier_id: supplierId,
-        purchase_date: `${purchaseDate}T12:00:00-04:00`,
+        purchase_date: getLocalDateTimestamp(purchaseDate),
         invoice_number: invoiceNumber,
         notes,
         idempotency_key: idempotencyKey,
